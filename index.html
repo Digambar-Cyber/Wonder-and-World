@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wander & World — Tour & Travel</title>
+  <meta name="description" content="Explore destinations, compare packages, and book your next adventure with Wander & World." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Animate.css (you used animate__ classes) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <!-- Script -->
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body>
+  <!-- Header / Hero -->
+  <header id="home" class="hero">
+    <nav class="nav" aria-label="Primary">
+      <div class="logo animate__animated animate__pulse animate__infinite">Wander & World</div>
+
+      <button class="hamburger" aria-label="Toggle menu" aria-controls="menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div id="menu" class="menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="Destinations.html" class="nav-link">Destinations</a>
+        <a href="Packages.html" class="nav-link">Packages</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="signin.html" class="nav-link">Login</a>
+        <a href="signin.html" class="nav-link">Register</a>
+      </div>
+    </nav>
+
+    <main class="hero-content">
+      <section>
+        <h3>Welcome to our page</h3>
+        <h1>
+          Do come & visit <span id="rotate-words" class="highlight">India</span>
+        </h1>
+        <p>
+          Explore the world with us! Discover amazing destinations, book your dream vacation,
+          and create unforgettable memories.
+        </p>
+        <div class="btns">
+          <a href="#about" class="btn1">Learn More</a>
+          <a href="#contact" class="btn2">Book Now</a>
+        </div>
+      </section>
+    </main>
+  </header>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+      We’re a travel-first team crafting routes, stays, and experiences for every budget.
+      From curated city breaks to slow-travel itineraries — we make trips stress-free and personal.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <ul class="service-list">
+      <li>Custom Itineraries & Visa Guidance</li>
+      <li>Flight & Hotel Bookings</li>
+      <li>Local Guides & Experiences</li>
+      <li>Group Tours & Student Trips</li>
+    </ul>
+  </section>
+
+  <!-- 7 Wonders Gallery -->
+  <section id="gallery" class="gallery">
+    <div class="gallery-head">
+      <h2>Explore the 7 Wonders</h2>
+      <input type="search" id="gallery-search" placeholder="Search (e.g., Italy, Wall, Petra)..." aria-label="Filter gallery" />
+    </div>
+
+    <div class="cards" id="cards">
+      <article class="card" data-name="Taj Mahal India">
+        <img src="assets/img/tajmahal india.jpg" alt="Taj Mahal, India" loading="lazy">
+        <p>Taj Mahal, India</p>
+      </article>
+
+      <article class="card" data-name="Chichen Itza Mexico">
+        <img src="assets/img/chichenitza-mexico.jpeg" alt="Chichén Itzá, Mexico" loading="lazy">
+        <p>Chichén Itzá, Mexico</p>
+      </article>
+
+      <article class="card" data-name="Colosseum Italy Rome">
+        <img src="assets/img/Romanco_osseum-italy.jpeg" alt="Colosseum, Italy" loading="lazy">
+        <p>Colosseum, Italy</p>
+      </article>
+
+      <article class="card" data-name="Christ the Redeemer Brazil">
+        <img src="assets/img/christ-brazil.jpeg" alt="Christ the Redeemer, Brazil" loading="lazy">
+        <p>Christ the Redeemer, Brazil</p>
+      </article>
+
+      <article class="card" data-name="Great Wall China">
+        <img src="assets/img/greatwall.jpeg" alt="Great Wall, China" loading="lazy">
+        <p>Great Wall, China</p>
+      </article>
+
+      <article class="card" data-name="Petra Jordan">
+        <img src="assets/img/Petra-jorden.jpeg" alt="Petra, Jordan" loading="lazy">
+        <p>Petra, Jordan</p>
+      </article>
+
+      <article class="card" data-name="Machu Picchu Peru">
+        <img src="assets/img/machu-picchu-peru.jpeg" alt="Machu Picchu, Peru" loading="lazy">
+        <p>Machu Picchu, Peru</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Lightbox (for gallery) -->
+  <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <button class="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" alt="">
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <!-- Footer / Contact -->
+  <footer id="contact">
+    <p>&copy; 2025 Wander & World. All rights reserved.</p>
+    <p>Follow us:
+      <a href="https://www.instagram.com/devil_boy_kanhu07/" target="_blank" rel="noopener">Instagram</a> |
+      <a href="https://www.facebook.com/kalu.pradhna.54" target="_blank" rel="noopener">Facebook</a> |
+      <a href="#" aria-disabled="true">Twitter</a>
+    </p>
+
+    <form id="newsletter-form" novalidate>
+      <label for="email">Subscribe to our newsletter:</label><br/>
+      <input id="email" name="email" type="email" placeholder="Enter your email" required />
+      <button type="submit">Subscribe</button>
+      <span id="email-msg" class="form-msg" aria-live="polite"></span>
+    </form>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="to-top" class="to-top" aria-label="Back to top">↑</button>
+</body>
+</html>
